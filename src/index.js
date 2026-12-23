@@ -6,7 +6,7 @@ app.use(express.json());
 
 app.get("/", (_req, res) => {
   res.status(200).json({
-    msg: "Hello, World!",
+    msg: "Hello, World! + Updated",
   });
 });
 
